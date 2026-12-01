@@ -1,0 +1,17 @@
+{
+  "name": "lec-7",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.3.0",
+    "hbs": "^4.4.0",
+    "request": "^2.88.2"
+  }
+}
